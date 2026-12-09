@@ -359,7 +359,7 @@ layout: center
 ---
 
 <div class="grid grid-cols-2 gap-10 items-center">
-<Meme src="/memes/harold.jpg" />
+<Meme src="/memes/kabour-meeting.jpg" />
 <div class="font-mono text-2xl leading-loose">
   <div v-click>"…the <span class="accent">settlement</span> window…"</div>
   <div v-click>"…after <span class="accent">clearing</span>…"</div>
@@ -369,7 +369,7 @@ layout: center
 </div>
 
 <!--
-Junior nodding in a meeting, understanding nothing.
+Kabour in the meeting, understanding nothing.
 
 They say words you've never heard: settlement, clearing, reconciliation. (Click each one in.) You write them down and nod.
 
@@ -494,26 +494,26 @@ class: text-center
 layout: center
 ---
 
-<Meme src="/memes/spiderman-pointing.jpg">
-  <span class="meme-label" style="left:6%">you, day one</span>
-  <span class="meme-label" style="right:6%">the new junior</span>
+<Meme src="/memes/kabour-lahbib.gif">
+  <span class="meme-label" style="left:3%">you, months later</span>
+  <span class="meme-label" style="right:3%">new junior</span>
 </Meme>
 
 <style>
 .meme-label {
   position: absolute;
-  bottom: 6%;
+  top: 4%;
   background: var(--ink);
   color: var(--paper);
   font-family: 'JetBrains Mono', monospace;
-  padding: 0.3rem 0.8rem;
+  padding: 0.2rem 0.6rem;
   border-radius: 6px;
-  font-size: 1.1rem;
+  font-size: 0.85rem;
 }
 </style>
 
 <!--
-Spider-Man pointing at Spider-Man: "you on day one" and "the new junior".
+Kabour explaining things to Lahbib: that's you now, and the new junior hanging on every word. Let the GIF play.
 -->
 
 ---
@@ -589,6 +589,37 @@ Three things to start now:
 1. Learn fundamentals, not just frameworks. Any strange tool is learnable when you understand what's underneath.
 2. Read code you didn't write. Open source projects are the best training for day one.
 3. When something looks weird, ask why it exists. There's almost always a reason, and usually it's the business.
+-->
+
+---
+layout: center
+---
+
+<Meme src="/memes/hakimi-panenka.jpg">
+  <span class="meme-label" style="left:3%;top:6%;bottom:auto">you, one year from now</span>
+  <span class="meme-label" style="right:3%;top:6%;bottom:auto">a 4,000-line class</span>
+</Meme>
+
+<div class="text-2xl mt-6 font-bold text-center">Calm. Panenka. <span class="accent">Dima Maghrib.</span></div>
+
+<style>
+.meme-label {
+  position: absolute;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: 'JetBrains Mono', monospace;
+  padding: 0.3rem 0.8rem;
+  border-radius: 6px;
+  font-size: 1.1rem;
+}
+</style>
+
+<!--
+Hakimi's Panenka against Spain, World Cup 2022. Pure calm under pressure.
+
+"That's you, a year from now. The codebase dives one way, you chip it straight down the middle."
+
+Let the room cheer, then go to Liam.
 -->
 
 ---
