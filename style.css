@@ -1,0 +1,96 @@
+:root {
+  --paper: #f6f2ea;
+  --ink: #17161b;
+  --accent: #ff5a36;
+  --muted: #6d6a72;
+}
+
+.slidev-layout {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.slidev-layout h1 {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.accent { color: var(--accent); }
+.muted { color: var(--muted); }
+
+/* One huge line, centered: the talk's rhythm is mostly these. */
+.big {
+  font-size: 3.4rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+.darija {
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--accent);
+  font-size: 1.3rem;
+  margin-top: 1.5rem;
+}
+
+/* Act dividers: dark page, giant number. */
+.slidev-layout.act {
+  background: var(--ink);
+  color: var(--paper);
+}
+.act-num {
+  font-family: 'Anton', Impact, sans-serif;
+  font-size: 11rem;
+  line-height: 0.9;
+  color: var(--accent);
+}
+.act-title {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+.act-mood {
+  font-family: 'JetBrains Mono', monospace;
+  opacity: 0.6;
+  margin-top: 0.5rem;
+}
+
+.tag {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  margin-bottom: 1.2rem;
+}
+
+/* "This happened to me too" asides: a sticky note. */
+.me-too {
+  background: #ffe066;
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 var(--ink);
+  border-radius: 6px;
+  padding: 2rem 2.4rem;
+  max-width: 46rem;
+  transform: rotate(-1.5deg);
+  font-size: 1.6rem;
+  line-height: 1.35;
+}
+.me-too .tag { background: var(--accent); }
+
+.card {
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  box-shadow: 6px 6px 0 var(--ink);
+  background: #fff;
+  padding: 0.9rem 1.2rem;
+}
+
+.steps li { margin: 0.55rem 0; font-size: 1.3rem; }
+.steps li strong { color: var(--accent); }
+
+/* The Pikachu template has a blank caption band on top. */
+.pika img { width: 400px; height: 238px; object-fit: cover; object-position: bottom; }
