@@ -449,7 +449,7 @@ layout: center
 
 At my next company, I started by learning the business first.
 
-I ended up owning the context of a big service, and <strong>nobody could beat me there.</strong>
+I ended up owning the context of a big service, and
 </div>
 
 <!--
@@ -556,6 +556,10 @@ class: act text-center
 
 <div class="act-num mt-10" style="font-size:5rem">Questions?</div>
 
+<div class="muted text-base mt-6">Thanks to Mohamed Daoudi for helping me shape this talk, and to Kaoutar and YouCode for the invite.</div>
+
 <!--
 Chokran YouCode, show website, GitHub and LinkedIn, open Q&A (~5 min).
+
+Thank Mohamed Daoudi (helped build the idea) and Kaoutar + YouCode (invite).
 -->
